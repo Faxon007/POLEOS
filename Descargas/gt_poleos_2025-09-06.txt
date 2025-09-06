@@ -1,0 +1,4 @@
+
+prueba
+-r--r--r--    1 ftp      ftp                  0 Sep 05 10:41 archivo1.txt
+-r--r--r--    1 ftp      ftp                  0 Sep 05 10:41 cdr2.txt

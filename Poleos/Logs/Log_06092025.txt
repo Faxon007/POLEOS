@@ -1,0 +1,6 @@
+2025-09-06 11:37:14,969 - INFO - Conectado a 127.0.0.1 via ftp
+2025-09-06 11:38:05,052 - INFO - Conectado a 127.0.0.1 via ftp
+2025-09-06 11:38:08,306 - INFO - Conectado a 127.0.0.1 via ftp
+2025-09-06 11:40:59,167 - INFO - Conectado a 127.0.0.1 via ftp
+2025-09-06 11:49:26,922 - INFO - Conectado a rpa 12345678 via ftp
+2025-09-06 11:49:26,929 - INFO - Conectado a 127.0.0.1 via ftp

@@ -1,0 +1,2 @@
+2025-09-06 11:21:23,597 - INFO - Conectado a 127.0.0.1 via ftp
+2025-09-06 11:26:24,751 - INFO - Conectado a 127.0.0.1 via ftp
